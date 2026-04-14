@@ -1,0 +1,4 @@
+Toyota|2500
+Lada|900
+BMW|5000
+Kia|2000
